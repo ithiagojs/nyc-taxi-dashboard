@@ -1,7 +1,6 @@
-streamlit==1.53.1
-pandas==2.3.3
-duckdb==1.5.1
-plotly==6.5.2
-pyarrow==23.0.0
-jinja2
-matplo
+streamlit>=1.53.1
+pandas
+numpy
+pyarrow
+plotly
+matplotlib
