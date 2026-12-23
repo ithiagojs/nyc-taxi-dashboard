@@ -1,4 +1,5 @@
 streamlit>=1.53.1
+duckdb
 pandas
 numpy
 pyarrow
